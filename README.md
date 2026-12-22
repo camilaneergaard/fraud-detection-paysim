@@ -80,7 +80,7 @@ I tuned the threshold of Gradient Boosting B so that it has **the same precision
 
 **At the same alert quality, the model detects 453 more fraud cases than the rule (58% more)**, with an alert volume a team can still review.
 
-![Precision-recall curve: models vs rules](img/pr_curve.png)
+![Precision-recall curve: models vs rules](models%20vs%20rules;%20fraud%20detection.png)
 
 In the chart, model B's curve sits above and to the right of rule 2: the model beats the rule at any alert volume. Rule 1, on the other hand, sits outside model A's curve: when an almost perfect signal exists, a simple rule can beat a model.
 
